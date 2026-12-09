@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<title>Europa Drop (Beta)</title>
+</head>
+<body>
+<div class="beta">BETA · This is a test version. The full version launches on 1 January 2027.</div>
+<header><img class="logo" src="/logo.png" alt="Europa Drop"></header>
+<main>
+  <h1>Share a file that disappears</h1>
+  <p class="mu">Encrypted in your browser. View-only link with an expiry. No account needed.</p>
+
+  <section id="form">
+    <div class="tabs"><button type="button" id="tf" class="on">File</button><button type="button" id="tt">Text</button></div>
+    <div id="fb">
+      <input type="file" id="f" accept="image/png,image/jpeg,image/webp,image/gif,application/pdf">
+      <p class="mu small">Image or PDF, up to 10 MB.</p>
+    </div>
+    <textarea id="tx" placeholder="Paste text here" maxlength="20000" hidden></textarea>
+
+    <label for="ex">Expires after</label>
+    <select id="ex">
+      <option value="900">15 minutes</option>
+      <option value="1800">30 minutes</option>
+      <option value="3600">1 hour</option>
+      <option value="21600">6 hours</option>
+      <option value="86400">24 hours</option>
+    </select>
+
+    <label class="chk"><input type="checkbox" id="once"> Destroy after first view</label>
+
+    <p class="err" id="er" hidden></p>
+    <button class="btn" id="go">Create link</button>
+  </section>
+
+  <section id="res" hidden>
+    <h2>Your link is ready</h2>
+    <p class="mu" id="xp"></p>
+    <input type="text" id="lk" readonly>
+    <button class="btn" id="cp">Copy link</button>
+    <button class="btn alt" id="nw">Create another</button>
+    <p class="mu small">Keep the full link. The key is inside it and cannot be recovered.</p>
+  </section>
+</main>
+<footer>
+  <p>Beta version for testing · Full version launches on 1 January 2027</p>
+  <p>Powered by <a href="https://ai.europacrest.workers.dev/" target="_blank" rel="noopener">Europa AI</a> · by <a href="https://app.europacrest.workers.dev" target="_blank" rel="noopener">Europa Crest</a></p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
